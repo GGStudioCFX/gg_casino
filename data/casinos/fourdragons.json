@@ -1,0 +1,1081 @@
+{
+ "casino": "fourdragons",
+ "building": "prompt_chinese_casino",
+ "frame": {
+  "mlo": "i45pt_ch_casino (prompt_chinese_casino)",
+  "p0": [
+   311.8349,
+   247.7634
+  ],
+  "ang": 69.42,
+  "ffl": 89.755
+ },
+ "theme": {
+  "trim": "ember",
+  "stool": "velvet_gold",
+  "colors": {
+   "felt": "emerald",
+   "body": "mahogany",
+   "chairs": "crimson"
+  }
+ },
+ "banks": [
+  {
+   "spot": "FD01",
+   "kind": "prism_falls",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": 297.2,
+   "y": 267.211,
+   "z": 89.755,
+   "heading": 69.4,
+   "sign": false,
+   "at": [
+    [
+     296.795,
+     266.135,
+     89.755
+    ],
+    [
+     297.2,
+     267.211,
+     89.755
+    ],
+    [
+     297.605,
+     268.287,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD02",
+   "kind": "event_horizon",
+   "arrange": "row",
+   "count": 5,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 302.858,
+   "y": 267.983,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     300.705,
+     268.792,
+     89.755
+    ],
+    [
+     301.782,
+     268.388,
+     89.755
+    ],
+    [
+     302.858,
+     267.983,
+     89.755
+    ],
+    [
+     303.934,
+     267.578,
+     89.755
+    ],
+    [
+     305.011,
+     267.174,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD03",
+   "kind": "jade_lantern",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "meters"
+   },
+   "x": 310.714,
+   "y": 259.644,
+   "z": 89.755,
+   "heading": 249.4,
+   "sign": false,
+   "at": [
+    [
+     311.726,
+     262.335,
+     89.755
+    ],
+    [
+     311.321,
+     261.259,
+     89.755
+    ],
+    [
+     310.916,
+     260.182,
+     89.755
+    ],
+    [
+     310.512,
+     259.106,
+     89.755
+    ],
+    [
+     310.107,
+     258.029,
+     89.755
+    ],
+    [
+     309.702,
+     256.953,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD04",
+   "kind": "twelve_moons",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 311.584,
+   "y": 259.307,
+   "z": 89.755,
+   "heading": 69.4,
+   "sign": false,
+   "at": [
+    [
+     310.572,
+     256.616,
+     89.755
+    ],
+    [
+     310.977,
+     257.692,
+     89.755
+    ],
+    [
+     311.382,
+     258.769,
+     89.755
+    ],
+    [
+     311.786,
+     259.845,
+     89.755
+    ],
+    [
+     312.191,
+     260.922,
+     89.755
+    ],
+    [
+     312.596,
+     261.998,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD05",
+   "kind": "ember_crown",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 315.101,
+   "y": 257.954,
+   "z": 89.755,
+   "heading": 249.4,
+   "sign": false,
+   "at": [
+    [
+     316.113,
+     260.645,
+     89.755
+    ],
+    [
+     315.708,
+     259.569,
+     89.755
+    ],
+    [
+     315.303,
+     258.492,
+     89.755
+    ],
+    [
+     314.899,
+     257.416,
+     89.755
+    ],
+    [
+     314.494,
+     256.339,
+     89.755
+    ],
+    [
+     314.089,
+     255.263,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD06",
+   "kind": "hot_plate",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 315.971,
+   "y": 257.617,
+   "z": 89.755,
+   "heading": 69.4,
+   "sign": false,
+   "at": [
+    [
+     314.959,
+     254.926,
+     89.755
+    ],
+    [
+     315.364,
+     256.002,
+     89.755
+    ],
+    [
+     315.769,
+     257.079,
+     89.755
+    ],
+    [
+     316.173,
+     258.155,
+     89.755
+    ],
+    [
+     316.578,
+     259.232,
+     89.755
+    ],
+    [
+     316.983,
+     260.308,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD07",
+   "kind": "video_poker",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": 316.569,
+   "y": 285.599,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     315.82,
+     285.88,
+     89.755
+    ],
+    [
+     316.569,
+     285.599,
+     89.755
+    ],
+    [
+     317.318,
+     285.318,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD08",
+   "kind": "vinewood_sevens",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 320.691,
+   "y": 284.011,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     319.942,
+     284.292,
+     89.755
+    ],
+    [
+     320.691,
+     284.011,
+     89.755
+    ],
+    [
+     321.44,
+     283.73,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD09",
+   "kind": "solar_scarab",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 325.27,
+   "y": 282.172,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     324.194,
+     282.577,
+     89.755
+    ],
+    [
+     325.27,
+     282.172,
+     89.755
+    ],
+    [
+     326.346,
+     281.767,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD10",
+   "kind": "vespucci_fireworks",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": 326.418,
+   "y": 253.593,
+   "z": 89.755,
+   "heading": 249.4,
+   "sign": false,
+   "at": [
+    [
+     327.43,
+     256.284,
+     89.755
+    ],
+    [
+     327.025,
+     255.208,
+     89.755
+    ],
+    [
+     326.62,
+     254.131,
+     89.755
+    ],
+    [
+     326.216,
+     253.055,
+     89.755
+    ],
+    [
+     325.811,
+     251.978,
+     89.755
+    ],
+    [
+     325.406,
+     250.902,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD11",
+   "kind": "leviathan_deep",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 327.288,
+   "y": 253.256,
+   "z": 89.755,
+   "heading": 69.4,
+   "sign": false,
+   "at": [
+    [
+     326.276,
+     250.565,
+     89.755
+    ],
+    [
+     326.681,
+     251.641,
+     89.755
+    ],
+    [
+     327.086,
+     252.718,
+     89.755
+    ],
+    [
+     327.49,
+     253.794,
+     89.755
+    ],
+    [
+     327.895,
+     254.871,
+     89.755
+    ],
+    [
+     328.3,
+     255.947,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD12",
+   "kind": "titan_isle",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 330.805,
+   "y": 251.902,
+   "z": 89.755,
+   "heading": 249.4,
+   "sign": false,
+   "at": [
+    [
+     331.817,
+     254.593,
+     89.755
+    ],
+    [
+     331.412,
+     253.517,
+     89.755
+    ],
+    [
+     331.007,
+     252.44,
+     89.755
+    ],
+    [
+     330.603,
+     251.364,
+     89.755
+    ],
+    [
+     330.198,
+     250.287,
+     89.755
+    ],
+    [
+     329.793,
+     249.211,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD13",
+   "kind": "four_corners",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 331.674,
+   "y": 251.566,
+   "z": 89.755,
+   "heading": 69.4,
+   "sign": false,
+   "at": [
+    [
+     330.662,
+     248.875,
+     89.755
+    ],
+    [
+     331.067,
+     249.951,
+     89.755
+    ],
+    [
+     331.472,
+     251.028,
+     89.755
+    ],
+    [
+     331.876,
+     252.104,
+     89.755
+    ],
+    [
+     332.281,
+     253.181,
+     89.755
+    ],
+    [
+     332.686,
+     254.257,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD14",
+   "kind": "aurora_howl",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 335.554,
+   "y": 278.209,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     334.478,
+     278.614,
+     89.755
+    ],
+    [
+     335.554,
+     278.209,
+     89.755
+    ],
+    [
+     336.63,
+     277.804,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD15",
+   "kind": "multi_poker",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "halo",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": 340.155,
+   "y": 276.42,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     339.406,
+     276.701,
+     89.755
+    ],
+    [
+     340.155,
+     276.42,
+     89.755
+    ],
+    [
+     340.904,
+     276.139,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD16",
+   "kind": "penthouse_express",
+   "arrange": "row",
+   "count": 6,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 343.666,
+   "y": 252.645,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     340.975,
+     253.657,
+     89.755
+    ],
+    [
+     342.051,
+     253.252,
+     89.755
+    ],
+    [
+     343.128,
+     252.847,
+     89.755
+    ],
+    [
+     344.204,
+     252.443,
+     89.755
+    ],
+    [
+     345.281,
+     252.038,
+     89.755
+    ],
+    [
+     346.357,
+     251.633,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD17",
+   "kind": "video_keno",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "pillar",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 344.332,
+   "y": 274.928,
+   "z": 89.755,
+   "heading": 339.4,
+   "sign": false,
+   "at": [
+    [
+     343.845,
+     275.111,
+     89.755
+    ],
+    [
+     344.819,
+     274.745,
+     89.755
+    ]
+   ]
+  },
+  {
+   "spot": "FD18",
+   "kind": "neon_overdrive",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": 346.699,
+   "y": 248.002,
+   "z": 89.755,
+   "heading": 249.4,
+   "sign": false,
+   "at": [
+    [
+     347.104,
+     249.078,
+     89.755
+    ],
+    [
+     346.699,
+     248.002,
+     89.755
+    ],
+    [
+     346.294,
+     246.926,
+     89.755
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "spot": "HP1",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 341.153,
+   "y": 250.492,
+   "z": 89.757,
+   "heading": 159.4
+  },
+  {
+   "spot": "HP2",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 300.506,
+   "y": 260.563,
+   "z": 89.757,
+   "heading": 339.4
+  },
+  {
+   "spot": "HP3",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 339.284,
+   "y": 246.174,
+   "z": 89.757,
+   "heading": 339.4
+  },
+  {
+   "spot": "HP4",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 302.232,
+   "y": 265.043,
+   "z": 89.757,
+   "heading": 159.4
+  },
+  {
+   "spot": "BJ1",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01b",
+   "x": 299.316,
+   "y": 263.832,
+   "z": 89.757,
+   "heading": 249.4,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "BJ2",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01b",
+   "x": 303.634,
+   "y": 261.963,
+   "z": 89.757,
+   "heading": 69.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "BJ3",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01b",
+   "x": 342.553,
+   "y": 247.364,
+   "z": 89.757,
+   "heading": 69.4,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "BJ4",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01b",
+   "x": 338.073,
+   "y": 249.09,
+   "z": 89.757,
+   "heading": 249.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "RL1",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 350.297,
+   "y": 257.012,
+   "z": 89.757,
+   "heading": 69.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL2",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 347.394,
+   "y": 258.102,
+   "z": 89.757,
+   "heading": 69.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL3",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 353.131,
+   "y": 255.948,
+   "z": 89.757,
+   "heading": 69.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL4",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 354.942,
+   "y": 260.771,
+   "z": 89.757,
+   "heading": 159.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL5",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 356.77,
+   "y": 265.637,
+   "z": 89.757,
+   "heading": 249.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL6",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 353.896,
+   "y": 266.716,
+   "z": 89.757,
+   "heading": 249.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL7",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01b",
+   "x": 351.032,
+   "y": 267.792,
+   "z": 89.757,
+   "heading": 249.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "BAC1",
+   "kind": "baccarat",
+   "x": 350.769,
+   "y": 262.338,
+   "z": 89.757,
+   "heading": 159.4,
+   "data": {
+    "colors": {
+     "felt": "emerald",
+     "body": "mahogany",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "wheel_1",
+   "kind": "prize_wheel",
+   "x": 300.3,
+   "y": 289.087,
+   "z": 89.75,
+   "heading": 24.4,
+   "wheel": {
+    "type": "lucky",
+    "template": "fortune"
+   }
+  },
+  {
+   "spot": "cage_west",
+   "kind": "cage",
+   "x": 302.653,
+   "y": 233.487,
+   "z": 92.67,
+   "heading": 65,
+   "data": {
+    "counter": true,
+    "top": 0.825
+   }
+  },
+  {
+   "spot": "cage_east",
+   "kind": "cage",
+   "x": 320.471,
+   "y": 226.186,
+   "z": 92.67,
+   "heading": 246,
+   "data": {
+    "counter": true,
+    "top": 0.725
+   }
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": 322.911,
+   "y": 266.712,
+   "z": 90.788,
+   "heading": 339.4
+  },
+  {
+   "spot": "bouncer_stair_n",
+   "kind": "bouncer",
+   "x": 309,
+   "y": 239.5,
+   "z": 92.522,
+   "heading": 270,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_stair_s",
+   "kind": "bouncer",
+   "x": 309,
+   "y": 237.1,
+   "z": 92.522,
+   "heading": 270,
+   "data": {
+    "alone": true
+   }
+  }
+ ]
+}

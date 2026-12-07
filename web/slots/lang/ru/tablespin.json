@@ -1,0 +1,23 @@
+{
+  "INNER RING": "ВНУТРЕННЕЕ КОЛЬЦО",
+  "MIDDLE RING": "СРЕДНЕЕ КОЛЬЦО",
+  "OUTER RING": "ВНЕШНЕЕ КОЛЬЦО",
+  "PAYS EVERY SIDE BET AT THE TABLE": "ПЛАТИТ ПО КАЖДОЙ ПОБОЧНОЙ СТАВКЕ СТОЛА",
+  "PICKS THE HOT SEAT": "ВЫБИРАЕТ СЧАСТЛИВОЕ МЕСТО",
+  "PAYS THE HOT SEAT, UP TO THE JACKPOT": "ПЛАТИТ СЧАСТЛИВОМУ МЕСТУ, ВПЛОТЬ ДО ДЖЕКПОТА",
+  "INNER": "ВНУТРИ",
+  "HOT SEAT": "ВЕЗУНЧИК",
+  "OUTER": "СНАРУЖИ",
+  "SIDE BET AT THE TABLES NEARBY": "ПОБОЧНАЯ СТАВКА ЗА СТОЛАМИ РЯДОМ",
+  "INNER RING PAYS EVERY SIDE BET": "ВНУТРЕННЕЕ КОЛЬЦО ПЛАТИТ ПО КАЖДОЙ ПОБОЧНОЙ СТАВКЕ",
+  "MIDDLE RING PICKS THE HOT SEAT": "СРЕДНЕЕ КОЛЬЦО ВЫБИРАЕТ СЧАСТЛИВОЕ МЕСТО",
+  "OUTER RING PAYS UP TO THE JACKPOT": "ВНЕШНЕЕ КОЛЬЦО ПЛАТИТ ВПЛОТЬ ДО ДЖЕКПОТА",
+  "LAST SPIN": "ПРОШЛОЕ ВРАЩЕНИЕ",
+  "THIS SPIN": "ЭТО ВРАЩЕНИЕ",
+  "NO SPIN YET": "ВРАЩЕНИЙ ЕЩЁ НЕ БЫЛО",
+  "SEAT {0}": "МЕСТО {0}",
+  "SEAT {0} WON": "МЕСТО {0} ВЫИГРАЛО",
+  "SEAT {0} WINS": "МЕСТО {0} ВЫИГРЫВАЕТ",
+  "JACKPOT!": "ДЖЕКПОТ!",
+  "EVERY SIDE BET AT THE TABLE PAID": "ВСЕ ПОБОЧНЫЕ СТАВКИ СТОЛА ВЫПЛАЧЕНЫ"
+}

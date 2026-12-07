@@ -1,0 +1,715 @@
+{
+ "casino": "gabzdiamond",
+ "building": "cfx-gabz-casino",
+ "frame": {
+  "mlo": "gabz_vw_vwdlc_int_01 (cfx-gabz-casino)",
+  "p0": [
+   975.6911,
+   40.3035
+  ],
+  "ang": 328.16,
+  "ffl": 70.06
+ },
+ "theme": {
+  "trim": "jade",
+  "stool": "chrome_white",
+  "colors": {
+   "felt": "teal",
+   "body": "ivory",
+   "chairs": "teal"
+  }
+ },
+ "banks": [
+  {
+   "spot": "GZ01",
+   "kind": "titan_isle",
+   "kinds": [
+    "titan_isle",
+    "aurora_howl",
+    "titan_isle",
+    "aurora_howl"
+   ],
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   },
+   "x": 995.26,
+   "y": 39.348,
+   "z": 70.06,
+   "heading": 4.2,
+   "sign": false,
+   "at": [
+    [
+     995.324,
+     38.471,
+     70.06
+    ],
+    [
+     996.137,
+     39.413,
+     70.06
+    ],
+    [
+     995.195,
+     40.226,
+     70.06
+    ],
+    [
+     994.382,
+     39.284,
+     70.06
+    ]
+   ]
+  },
+  {
+   "spot": "GZ02",
+   "kind": "solar_scarab",
+   "kinds": [
+    "solar_scarab",
+    "penthouse_express",
+    "solar_scarab",
+    "penthouse_express"
+   ],
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   },
+   "x": 995.217,
+   "y": 45.009,
+   "z": 70.06,
+   "heading": 4.2,
+   "sign": false,
+   "at": [
+    [
+     995.281,
+     44.131,
+     70.06
+    ],
+    [
+     996.094,
+     45.073,
+     70.06
+    ],
+    [
+     995.152,
+     45.886,
+     70.06
+    ],
+    [
+     994.339,
+     44.944,
+     70.06
+    ]
+   ]
+  },
+  {
+   "spot": "GZ03",
+   "kind": "leviathan_deep",
+   "kinds": [
+    "leviathan_deep",
+    "vespucci_fireworks",
+    "leviathan_deep",
+    "vespucci_fireworks"
+   ],
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   },
+   "x": 990.558,
+   "y": 48.187,
+   "z": 70.06,
+   "heading": 4.2,
+   "sign": false,
+   "at": [
+    [
+     990.623,
+     47.309,
+     70.06
+    ],
+    [
+     991.436,
+     48.251,
+     70.06
+    ],
+    [
+     990.494,
+     49.064,
+     70.06
+    ],
+    [
+     989.681,
+     48.122,
+     70.06
+    ]
+   ]
+  },
+  {
+   "spot": "GZ04",
+   "kind": "neon_overdrive",
+   "kinds": [
+    "neon_overdrive",
+    "hop_city",
+    "neon_overdrive",
+    "hop_city"
+   ],
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   },
+   "x": 985.282,
+   "y": 46.198,
+   "z": 70.06,
+   "heading": 4.2,
+   "sign": false,
+   "at": [
+    [
+     985.347,
+     45.321,
+     70.06
+    ],
+    [
+     986.16,
+     46.263,
+     70.06
+    ],
+    [
+     985.218,
+     47.076,
+     70.06
+    ],
+    [
+     984.405,
+     46.134,
+     70.06
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "spot": "GC1_1",
+   "kind": "video_poker",
+   "x": 981.803,
+   "y": 48.969,
+   "z": 70.06,
+   "heading": 17.7,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC1_2",
+   "kind": "video_poker",
+   "x": 982.556,
+   "y": 49.339,
+   "z": 70.06,
+   "heading": 34.7,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC1_3",
+   "kind": "video_poker",
+   "x": 983.167,
+   "y": 49.914,
+   "z": 70.06,
+   "heading": 51.7,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC1_4",
+   "kind": "video_poker",
+   "x": 983.585,
+   "y": 50.642,
+   "z": 70.06,
+   "heading": 68.7,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC2_1",
+   "kind": "multi_poker",
+   "x": 1000.149,
+   "y": 40.375,
+   "z": 70.06,
+   "heading": 227.5,
+   "look": {
+    "family": "halo",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC2_2",
+   "kind": "multi_poker",
+   "x": 999.666,
+   "y": 39.655,
+   "z": 70.06,
+   "heading": 244.7,
+   "look": {
+    "family": "halo",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC2_3",
+   "kind": "multi_poker",
+   "x": 999.416,
+   "y": 38.826,
+   "z": 70.06,
+   "heading": 261.8,
+   "look": {
+    "family": "halo",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC2_4",
+   "kind": "multi_poker",
+   "x": 999.42,
+   "y": 37.959,
+   "z": 70.06,
+   "heading": 278.8,
+   "look": {
+    "family": "halo",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "GC3_1",
+   "kind": "event_horizon",
+   "x": 993.625,
+   "y": 51.752,
+   "z": 70.06,
+   "heading": 290.8,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC3_2",
+   "kind": "event_horizon",
+   "x": 994.316,
+   "y": 50.701,
+   "z": 70.06,
+   "heading": 315.8,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC3_3",
+   "kind": "event_horizon",
+   "x": 995.385,
+   "y": 50.038,
+   "z": 70.06,
+   "heading": 340.7,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC3_4",
+   "kind": "event_horizon",
+   "x": 996.633,
+   "y": 49.887,
+   "z": 70.06,
+   "heading": 5.6,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_1",
+   "kind": "vinewood_sevens",
+   "x": 1017.895,
+   "y": 46.714,
+   "z": 68.86,
+   "heading": 60.5,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_2",
+   "kind": "vinewood_sevens",
+   "x": 1018.196,
+   "y": 47.5,
+   "z": 68.86,
+   "heading": 77.6,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_3",
+   "kind": "vinewood_sevens",
+   "x": 1018.254,
+   "y": 48.34,
+   "z": 68.86,
+   "heading": 94.6,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_4",
+   "kind": "vinewood_sevens",
+   "x": 1018.061,
+   "y": 49.16,
+   "z": 68.86,
+   "heading": 111.8,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_5",
+   "kind": "vinewood_sevens",
+   "x": 1017.636,
+   "y": 49.887,
+   "z": 68.86,
+   "heading": 128.8,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "GC4_6",
+   "kind": "vinewood_sevens",
+   "x": 1017.017,
+   "y": 50.457,
+   "z": 68.86,
+   "heading": 145.9,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "chrome_white",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "BJ1",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": 1023.018,
+   "y": 60.774,
+   "z": 68.86,
+   "heading": 103.5,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "BAC1",
+   "kind": "baccarat",
+   "x": 1027.855,
+   "y": 40.087,
+   "z": 68.86,
+   "heading": 103.5,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "HP1",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 1029.433,
+   "y": 44.078,
+   "heading": 23,
+   "z": 68.86
+  },
+  {
+   "spot": "HP2",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 1025.99,
+   "y": 57.92,
+   "heading": 180,
+   "z": 68.86
+  },
+  {
+   "spot": "BJ3",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": 1043.423,
+   "y": 56.801,
+   "z": 68.06,
+   "heading": 193.5,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "BJ4",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": 1044.392,
+   "y": 52.668,
+   "z": 68.06,
+   "heading": 13.5,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "HP3",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01",
+   "x": 1036.812,
+   "y": 50.909,
+   "z": 68.06,
+   "heading": 13.2
+  },
+  {
+   "spot": "HP4",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01",
+   "x": 1035.849,
+   "y": 55.028,
+   "z": 68.06,
+   "heading": 193.2
+  },
+  {
+   "spot": "RL1",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": 1025.802,
+   "y": 47.744,
+   "z": 68.86,
+   "heading": 223.2,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL2",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": 1024.628,
+   "y": 52.76,
+   "z": 68.86,
+   "heading": 143.2,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "PK8_1",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": 1027.421,
+   "y": 63.76,
+   "z": 68.86,
+   "heading": 328,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "PK8_2",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": 1033.11,
+   "y": 39.379,
+   "z": 68.86,
+   "heading": 238,
+   "data": {
+    "colors": {
+     "felt": "teal",
+     "body": "ivory",
+     "chairs": "teal"
+    }
+   }
+  },
+  {
+   "spot": "wheel_1",
+   "kind": "prize_wheel",
+   "x": 990.276,
+   "y": 42.84,
+   "z": 70.27,
+   "heading": 328.2,
+   "wheel": {
+    "type": "lucky"
+   }
+  },
+  {
+   "spot": "prize_car",
+   "kind": "prize_car",
+   "x": 975.691,
+   "y": 40.304,
+   "z": 71.152,
+   "heading": 328.2,
+   "data": {
+    "lights": false,
+    "spin": true
+   }
+  },
+  {
+   "spot": "cage_main",
+   "kind": "cage",
+   "x": 989.766,
+   "y": 31.737,
+   "z": 70.47,
+   "heading": 228.2,
+   "data": {
+    "counter": true,
+    "top": 1.14,
+    "seat": 0.74,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": 981.524,
+   "y": 25.219,
+   "z": 71.51,
+   "heading": 124
+  },
+  {
+   "spot": "bouncer_door_l",
+   "kind": "bouncer",
+   "x": 956.666,
+   "y": 33.015,
+   "z": 70.901,
+   "heading": 328.2,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_door_r",
+   "kind": "bouncer",
+   "x": 960.058,
+   "y": 30.895,
+   "z": 70.901,
+   "heading": 328.2,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_vip_1",
+   "kind": "bouncer",
+   "x": 1000.722,
+   "y": 43.311,
+   "z": 70.06,
+   "heading": 283.1,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_vip_2",
+   "kind": "bouncer",
+   "x": 1000.12,
+   "y": 45.887,
+   "z": 70.06,
+   "heading": 283.1,
+   "data": {
+    "alone": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+    "_note": "Baylight's doors for ox_doorlock: each leaf's world position and heading. kind: public = unlocked, staff = locked, vault = locked to the boss grade; the casino's job opens all three.",
+    "resource": "gg_mlo_baylight",
+    "short": "baylight",
+    "doors": [
+        {
+            "id": "vest_out", "kind": "public", "label": "Vestibule, outer glass doors",
+            "doors": [
+                { "model": "gg_bl_door_glass01", "coords": [-63.2189, 6500.3937, 31.94], "heading": 45 },
+                { "model": "gg_bl_door_glass02", "coords": [-64.8735, 6498.7391, 31.94], "heading": 45 }
+            ]
+        },
+        {
+            "id": "vest_in", "kind": "public", "label": "Vestibule, inner glass doors",
+            "doors": [
+                { "model": "gg_bl_door_glass01", "coords": [-65.2518, 6502.4267, 31.94], "heading": 45 },
+                { "model": "gg_bl_door_glass02", "coords": [-66.9064, 6500.772, 31.94], "heading": 45 }
+            ]
+        },
+        {
+            "id": "lan_garden", "kind": "public", "label": "Lobby to the garden",
+            "doors": [
+                { "model": "gg_bl_door_glass01", "coords": [-70.2015, 6498.0143, 31.94], "heading": 315 },
+                { "model": "gg_bl_door_glass02", "coords": [-71.8562, 6499.669, 31.94], "heading": 315 }
+            ]
+        },
+        { "id": "mgmt", "kind": "staff", "label": "Lobby to the staff corridor", "model": "gg_bl_door_staff01", "coords": [-64.7809, 6508.2207, 31.763], "heading": 315 },
+        { "id": "cage", "kind": "staff", "label": "Corridor to the cage (players use the teller windows)", "model": "gg_bl_door_secure01", "coords": [-63.9953, 6511.4614, 31.763], "heading": 45 },
+        { "id": "count", "kind": "staff", "label": "Count room", "model": "gg_bl_door_secure01", "coords": [-64.066, 6514.294, 31.763], "heading": 315 },
+        { "id": "vault", "kind": "vault", "label": "Vault", "model": "gg_bl_door_vault01", "coords": [-61.4971, 6516.8587, 31.66], "heading": 315 },
+        { "id": "office", "kind": "staff", "label": "Manager's office", "model": "gg_bl_door_flush01", "coords": [-55.3056, 6520.151, 31.763], "heading": 45 },
+        { "id": "bar_staff", "kind": "staff", "label": "Bar, staff door", "model": "gg_bl_door_staff01", "coords": [-57.1441, 6514.9184, 31.763], "heading": 45 },
+        { "id": "boh_out", "kind": "staff", "label": "Back of house, service door out", "model": "gg_bl_door_steel01", "coords": [-53.8087, 6520.7952, 31.763], "heading": 135 },
+        { "id": "wc_m", "kind": "public", "label": "Men's restroom", "model": "gg_bl_door_wc01", "coords": [-65.8217, 6526.0398, 31.763], "heading": 225 },
+        { "id": "wc_f", "kind": "public", "label": "Women's restroom", "model": "gg_bl_door_wc01", "coords": [-67.4679, 6529.202, 31.763], "heading": 45 },
+        { "id": "floor_exit", "kind": "staff", "label": "Gaming floor, fire exit", "model": "gg_bl_door_steel01", "coords": [-76.1179, 6529.1786, 31.763], "heading": 225 }
+    ],
+    "skipped": []
+}

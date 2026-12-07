@@ -1,0 +1,1222 @@
+{
+ "casino": "belladonna",
+ "building": "gg_mlo_belladonna",
+ "frame": {
+  "mlo": "gg_cr_belladonna",
+  "p0": [
+   -1318.332,
+   335.342
+  ],
+  "ang": 286.75,
+  "ffl": 64.51
+ },
+ "banks": [
+  {
+   "spot": "MP01",
+   "kind": "ember_crown",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1249.632,
+   "y": 350.262,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP01_1",
+    "MP01_2",
+    "MP01_3",
+    "MP01_4"
+   ],
+   "at": [
+    [
+     -1250.07,
+     349.499,
+     63.01
+    ],
+    [
+     -1248.869,
+     349.824,
+     63.01
+    ],
+    [
+     -1249.194,
+     351.025,
+     63.01
+    ],
+    [
+     -1250.395,
+     350.7,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "MP02",
+   "kind": "prism_falls",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "title"
+   },
+   "x": -1256.572,
+   "y": 354.242,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP02_1",
+    "MP02_2",
+    "MP02_3",
+    "MP02_4"
+   ],
+   "at": [
+    [
+     -1257.01,
+     353.479,
+     63.01
+    ],
+    [
+     -1255.809,
+     353.804,
+     63.01
+    ],
+    [
+     -1256.134,
+     355.005,
+     63.01
+    ],
+    [
+     -1257.335,
+     354.68,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "MP03",
+   "kind": "leviathan_deep",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1246.747,
+   "y": 355.293,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP03_1",
+    "MP03_2",
+    "MP03_3",
+    "MP03_4"
+   ],
+   "at": [
+    [
+     -1247.185,
+     354.53,
+     63.01
+    ],
+    [
+     -1245.984,
+     354.855,
+     63.01
+    ],
+    [
+     -1246.309,
+     356.056,
+     63.01
+    ],
+    [
+     -1247.51,
+     355.731,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "MP04",
+   "kind": "penthouse_express",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1253.686,
+   "y": 359.273,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP04_1",
+    "MP04_2",
+    "MP04_3",
+    "MP04_4"
+   ],
+   "at": [
+    [
+     -1254.124,
+     358.51,
+     63.01
+    ],
+    [
+     -1252.923,
+     358.835,
+     63.01
+    ],
+    [
+     -1253.248,
+     360.036,
+     63.01
+    ],
+    [
+     -1254.449,
+     359.711,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "MP05",
+   "kind": "twelve_moons",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1252.518,
+   "y": 345.231,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP05_1",
+    "MP05_2",
+    "MP05_3",
+    "MP05_4"
+   ],
+   "at": [
+    [
+     -1252.956,
+     344.468,
+     63.01
+    ],
+    [
+     -1251.755,
+     344.793,
+     63.01
+    ],
+    [
+     -1252.08,
+     345.994,
+     63.01
+    ],
+    [
+     -1253.281,
+     345.669,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "MP06",
+   "kind": "vespucci_fireworks",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "title"
+   },
+   "x": -1259.457,
+   "y": 349.212,
+   "z": 63.01,
+   "heading": 330.16,
+   "seats": [
+    "MP06_1",
+    "MP06_2",
+    "MP06_3",
+    "MP06_4"
+   ],
+   "at": [
+    [
+     -1259.895,
+     348.449,
+     63.01
+    ],
+    [
+     -1258.694,
+     348.774,
+     63.01
+    ],
+    [
+     -1259.019,
+     349.975,
+     63.01
+    ],
+    [
+     -1260.22,
+     349.65,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "PE1",
+   "kind": "neon_overdrive",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1244.947,
+   "y": 339.082,
+   "z": 63.76,
+   "heading": 256.89,
+   "seats": [
+    "PE1_1",
+    "PE1_2",
+    "PE1_3",
+    "PE1_4"
+   ],
+   "at": [
+    [
+     -1245.804,
+     339.282,
+     63.76
+    ],
+    [
+     -1245.147,
+     338.225,
+     63.76
+    ],
+    [
+     -1244.09,
+     338.882,
+     63.76
+    ],
+    [
+     -1244.747,
+     339.939,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "PE2",
+   "kind": "four_corners",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1247.935,
+   "y": 333.967,
+   "z": 63.76,
+   "heading": 240.89,
+   "seats": [
+    "PE2_1",
+    "PE2_2",
+    "PE2_3",
+    "PE2_4"
+   ],
+   "at": [
+    [
+     -1248.704,
+     334.395,
+     63.76
+    ],
+    [
+     -1248.363,
+     333.198,
+     63.76
+    ],
+    [
+     -1247.166,
+     333.539,
+     63.76
+    ],
+    [
+     -1247.507,
+     334.736,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "PE3",
+   "kind": "event_horizon",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1236.171,
+   "y": 353.401,
+   "z": 63.76,
+   "heading": 273.89,
+   "seats": [
+    "PE3_1",
+    "PE3_2",
+    "PE3_3",
+    "PE3_4"
+   ],
+   "at": [
+    [
+     -1237.049,
+     353.341,
+     63.76
+    ],
+    [
+     -1236.111,
+     352.523,
+     63.76
+    ],
+    [
+     -1235.293,
+     353.461,
+     63.76
+    ],
+    [
+     -1236.231,
+     354.279,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "PW1",
+   "kind": "titan_isle",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1268.633,
+   "y": 352.82,
+   "z": 63.76,
+   "heading": 132.89,
+   "seats": [
+    "PW1_1",
+    "PW1_2",
+    "PW1_3",
+    "PW1_4"
+   ],
+   "at": [
+    [
+     -1267.988,
+     353.419,
+     63.76
+    ],
+    [
+     -1269.232,
+     353.465,
+     63.76
+    ],
+    [
+     -1269.278,
+     352.221,
+     63.76
+    ],
+    [
+     -1268.034,
+     352.175,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "PW2",
+   "kind": "blaine_legends",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1271.59,
+   "y": 347.686,
+   "z": 63.76,
+   "heading": 148.89,
+   "seats": [
+    "PW2_1",
+    "PW2_2",
+    "PW2_3",
+    "PW2_4"
+   ],
+   "at": [
+    [
+     -1271.135,
+     348.439,
+     63.76
+    ],
+    [
+     -1272.343,
+     348.141,
+     63.76
+    ],
+    [
+     -1272.045,
+     346.933,
+     63.76
+    ],
+    [
+     -1270.837,
+     347.231,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "PW3",
+   "kind": "solar_scarab",
+   "arrange": "pod",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "x": -1260.563,
+   "y": 367.548,
+   "z": 63.76,
+   "heading": 25.89,
+   "seats": [
+    "PW3_1",
+    "PW3_2",
+    "PW3_3",
+    "PW3_4"
+   ],
+   "at": [
+    [
+     -1260.179,
+     366.756,
+     63.76
+    ],
+    [
+     -1259.771,
+     367.932,
+     63.76
+    ],
+    [
+     -1260.947,
+     368.34,
+     63.76
+    ],
+    [
+     -1261.355,
+     367.164,
+     63.76
+    ]
+   ]
+  },
+  {
+   "spot": "GH001",
+   "kind": "jade_lantern",
+   "arrange": "row",
+   "count": 2,
+   "sign": false,
+   "x": -1242.494,
+   "y": 351.166,
+   "z": 63.01,
+   "heading": 262.66,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "meters"
+   },
+   "seats": [
+    "GH001_1",
+    "GH001_2"
+   ],
+   "at": [
+    [
+     -1242.421,
+     351.736,
+     63.01
+    ],
+    [
+     -1242.567,
+     350.596,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "GH002",
+   "kind": "pier_pressure",
+   "arrange": "row",
+   "count": 2,
+   "sign": false,
+   "x": -1259.395,
+   "y": 360.86,
+   "z": 63.01,
+   "heading": 37.66,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "title"
+   },
+   "seats": [
+    "GH002_1",
+    "GH002_2"
+   ],
+   "at": [
+    [
+     -1259.85,
+     360.509,
+     63.01
+    ],
+    [
+     -1258.94,
+     361.211,
+     63.01
+    ]
+   ]
+  },
+  {
+   "spot": "PZL",
+   "kind": "rockford_flip",
+   "arrange": "pod",
+   "count": 4,
+   "x": -1265.259,
+   "y": 339.295,
+   "z": 63.31,
+   "heading": 330.16,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "seats": [
+    "PZL_1",
+    "PZL_2",
+    "PZL_3",
+    "PZL_4"
+   ],
+   "at": [
+    [
+     -1265.697,
+     338.532,
+     63.31
+    ],
+    [
+     -1264.496,
+     338.857,
+     63.31
+    ],
+    [
+     -1264.821,
+     340.058,
+     63.31
+    ],
+    [
+     -1266.022,
+     339.733,
+     63.31
+    ]
+   ]
+  },
+  {
+   "spot": "PZR",
+   "kind": "la_mesa_murals",
+   "arrange": "pod",
+   "count": 4,
+   "x": -1258.844,
+   "y": 335.607,
+   "z": 63.31,
+   "heading": 330.16,
+   "look": {
+    "family": "grand",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "both"
+   },
+   "seats": [
+    "PZR_1",
+    "PZR_2",
+    "PZR_3",
+    "PZR_4"
+   ],
+   "at": [
+    [
+     -1259.282,
+     334.844,
+     63.31
+    ],
+    [
+     -1258.081,
+     335.169,
+     63.31
+    ],
+    [
+     -1258.406,
+     336.37,
+     63.31
+    ],
+    [
+     -1259.607,
+     336.045,
+     63.31
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "spot": "suite_w_blackjack_1",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01",
+   "x": -1296.358,
+   "y": 328.432,
+   "z": 70.51,
+   "heading": 196.75,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "suite_w_roulette_1",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": -1300.619,
+   "y": 327.149,
+   "z": 70.51,
+   "heading": 196.75,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "SW001",
+   "kind": "furnace7",
+   "model": "gg_cas_f7",
+   "x": -1303.324,
+   "y": 332.841,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "SW002",
+   "kind": "vault_row",
+   "model": "gg_cas_vault",
+   "x": -1302.415,
+   "y": 333.115,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "SW003",
+   "kind": "drop_zone",
+   "model": "gg_cas_drop",
+   "x": -1301.505,
+   "y": 333.389,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "SW004",
+   "kind": "video_poker",
+   "x": -1300.595,
+   "y": 333.662,
+   "z": 70.51,
+   "heading": 16.75,
+   "look": {
+    "family": "twin",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "suite_e_baccarat_1",
+   "kind": "baccarat",
+   "x": -1295.872,
+   "y": 320.745,
+   "z": 70.51,
+   "heading": 196.75,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "suite_e_roulette_1",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": -1299.798,
+   "y": 319.564,
+   "z": 70.51,
+   "heading": 196.75,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "SE001",
+   "kind": "video_poker",
+   "x": -1300.482,
+   "y": 324.089,
+   "z": 70.51,
+   "heading": 16.75,
+   "look": {
+    "family": "twin",
+    "trim": "royal",
+    "stool": "velvet_purple",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "SE002",
+   "kind": "starfall",
+   "x": -1299.578,
+   "y": 324.382,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "SE003",
+   "kind": "vault_row",
+   "model": "gg_cas_vault",
+   "x": -1298.662,
+   "y": 324.637,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "SE004",
+   "kind": "furnace7",
+   "model": "gg_cas_f7",
+   "x": -1297.752,
+   "y": 324.91,
+   "z": 70.51,
+   "heading": 16.75
+  },
+  {
+   "spot": "wheel",
+   "kind": "prize_wheel",
+   "x": -1245.54,
+   "y": 365.436,
+   "z": 63.61,
+   "heading": 330.16,
+   "wheel": {
+    "type": "lucky"
+   }
+  },
+  {
+   "spot": "PODIUM",
+   "kind": "prize_podium",
+   "model": "ch_prop_podium_casino_01a",
+   "x": -1240.942,
+   "y": 373.276,
+   "z": 63.91,
+   "heading": 329.89
+  },
+  {
+   "spot": "BJ11",
+   "kind": "blackjack",
+   "x": -1237.725,
+   "y": 341.475,
+   "z": 63.46,
+   "heading": 330.16,
+   "model": "vw_prop_casino_blckjack_01",
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "BJ12",
+   "kind": "roulette",
+   "x": -1232.694,
+   "y": 338.589,
+   "z": 63.46,
+   "heading": 330.16,
+   "model": "vw_prop_casino_roulette_01",
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "BJ21",
+   "kind": "roulette",
+   "x": -1235.735,
+   "y": 344.945,
+   "z": 63.46,
+   "heading": 150.16,
+   "data": {
+    "strike": false,
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   },
+   "model": "vw_prop_casino_roulette_01"
+  },
+  {
+   "spot": "BJ22",
+   "kind": "blackjack",
+   "x": -1230.704,
+   "y": 342.059,
+   "z": 63.46,
+   "heading": 150.16,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   },
+   "model": "vw_prop_casino_blckjack_01"
+  },
+  {
+   "spot": "RL11",
+   "kind": "roulette",
+   "x": -1275.174,
+   "y": 362.954,
+   "z": 63.46,
+   "heading": 330.16,
+   "model": "vw_prop_casino_roulette_01",
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL12",
+   "kind": "blackjack",
+   "x": -1270.143,
+   "y": 360.068,
+   "z": 63.46,
+   "heading": 330.16,
+   "model": "vw_prop_casino_blckjack_01",
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "RL21",
+   "kind": "blackjack",
+   "x": -1273.184,
+   "y": 366.423,
+   "z": 63.46,
+   "heading": 150.16,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   },
+   "model": "vw_prop_casino_blckjack_01"
+  },
+  {
+   "spot": "RL22",
+   "kind": "roulette",
+   "x": -1268.153,
+   "y": 363.537,
+   "z": 63.46,
+   "heading": 150.16,
+   "data": {
+    "strike": false,
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   },
+   "model": "vw_prop_casino_roulette_01"
+  },
+  {
+   "spot": "BT2",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": -1256.077,
+   "y": 377.4,
+   "z": 63.76,
+   "heading": 7.16,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "BT3",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": -1229.895,
+   "y": 362.378,
+   "z": 63.76,
+   "heading": 293.18,
+   "data": {
+    "colors": {
+     "felt": "royal_purple",
+     "body": "onyx",
+     "chairs": "royal_purple"
+    }
+   }
+  },
+  {
+   "spot": "cage_1",
+   "kind": "cage",
+   "x": -1262.828,
+   "y": 316.705,
+   "z": 64.51,
+   "heading": 240.16,
+   "data": {
+    "counter": true,
+    "top": 1.18,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "cage_2",
+   "kind": "cage",
+   "x": -1262.107,
+   "y": 317.963,
+   "z": 64.51,
+   "heading": 240.16,
+   "data": {
+    "counter": true,
+    "top": 1.18,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "bouncer_door_l",
+   "kind": "bouncer",
+   "x": -1274.152,
+   "y": 321.077,
+   "z": 64.51,
+   "heading": 330.16,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_door_r",
+   "kind": "bouncer",
+   "x": -1269.381,
+   "y": 318.34,
+   "z": 64.51,
+   "heading": 330.16,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_cage",
+   "kind": "bouncer",
+   "x": -1261.896,
+   "y": 321.446,
+   "z": 64.51,
+   "heading": 330.16,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_lift",
+   "kind": "bouncer",
+   "x": -1272.582,
+   "y": 334.929,
+   "z": 63.31,
+   "heading": 54.35,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "boss_desk",
+   "kind": "casino_office",
+   "x": -1258.796,
+   "y": 306.162,
+   "z": 64.51,
+   "heading": 16.75,
+   "data": {
+    "own": {
+     "top": 0.8,
+     "chair": 1.1,
+     "screen": 0.15,
+     "model": "ex_prop_offchair_exec_03"
+    }
+   }
+  },
+  {
+   "spot": "money_counter",
+   "kind": "counting",
+   "x": -1254.39,
+   "y": 306.235,
+   "z": 64.51,
+   "heading": 286.75,
+   "data": {}
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": -1297.498,
+   "y": 333.19,
+   "z": 71.61,
+   "heading": 16.75
+  }
+ ],
+ "left": [
+  {
+   "spots": [
+    "IA001",
+    "IA002",
+    "IA003",
+    "IA004",
+    "ID001",
+    "ID002",
+    "ID003",
+    "ID004",
+    "IB001",
+    "IB002",
+    "IB003",
+    "IB004",
+    "IC001",
+    "IC002",
+    "IC003",
+    "IC004"
+   ],
+   "why": "the ring's four-way islands give way to its pods (REGROUP)"
+  },
+  {
+   "spots": [
+    "wheel_00",
+    "wheel_pointer"
+   ],
+   "why": "part of the prize wheel: the lucky wheel's place draws its wheel and pointer"
+  },
+  {
+   "spots": [
+    "jackpot_cash_1",
+    "jackpot_cash_2",
+    "jackpot_cash_3",
+    "jackpot_cash_4",
+    "jackpot_cash_5",
+    "jackpot_cash_6",
+    "jackpot_cash_7",
+    "jackpot_cash_8",
+    "jackpot_cash_9",
+    "jackpot_cash_10",
+    "jackpot_cash_11",
+    "jackpot_cash_12",
+    "jackpot_cash_13",
+    "jackpot_cash_14",
+    "jackpot_cash_15",
+    "jackpot_cash_16"
+   ],
+   "why": "the jackpot's cash pile gives way to the grand prize podium (REGROUP)"
+  },
+  {
+   "spots": [
+    "grand_l_glass",
+    "grand_l_lever",
+    "grand_l_queue"
+   ],
+   "why": "part of the Plinko machine: its place draws the glass, lever and queue rail"
+  },
+  {
+   "spots": [
+    "grand_l"
+   ],
+   "why": "Bellfall, the big walk-up Plinko, is off the floor: an 8-seat hold'em stands in its alcove"
+  },
+  {
+   "spots": [
+    "room_holdem_8seat_1",
+    "room_baccarat_1",
+    "room_blackjack_1",
+    "room_blackjack_2",
+    "room_craps_1",
+    "room_roulette_1",
+    "room_roulette_2",
+    "room_roulette_3"
+   ],
+   "why": "the bay's tables stand again as a pit of four, dealers back to back in the middle (REFLOOR); baccarat is parked, an 8-seat hold'em stands in each Plinko alcove"
+  },
+  {
+   "spots": [
+    "PZ001",
+    "PZ002",
+    "PZ003",
+    "PZ004"
+   ],
+   "why": "the plaza's four loose machines give way to the entrance pods (a grander welcome)"
+  }
+ ]
+}

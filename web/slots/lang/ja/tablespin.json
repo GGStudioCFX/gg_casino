@@ -1,0 +1,23 @@
+{
+  "INNER RING": "内側リング",
+  "MIDDLE RING": "中央リング",
+  "OUTER RING": "外側リング",
+  "PAYS EVERY SIDE BET AT THE TABLE": "テーブルのサイドベットをすべて配当",
+  "PICKS THE HOT SEAT": "当たり席を選ぶ",
+  "PAYS THE HOT SEAT, UP TO THE JACKPOT": "当たり席に配当、最大でジャックポット",
+  "INNER": "内側",
+  "HOT SEAT": "当たり席",
+  "OUTER": "外側",
+  "SIDE BET AT THE TABLES NEARBY": "近くのテーブルでサイドベット",
+  "INNER RING PAYS EVERY SIDE BET": "内側リングはすべてのサイドベットに配当",
+  "MIDDLE RING PICKS THE HOT SEAT": "中央リングが当たり席を選ぶ",
+  "OUTER RING PAYS UP TO THE JACKPOT": "外側リングは最大でジャックポットを配当",
+  "LAST SPIN": "前回のスピン",
+  "THIS SPIN": "今回のスピン",
+  "NO SPIN YET": "まだスピンなし",
+  "SEAT {0}": "{0}番席",
+  "SEAT {0} WON": "{0}番席が獲得",
+  "SEAT {0} WINS": "{0}番席の勝ち",
+  "JACKPOT!": "ジャックポット！",
+  "EVERY SIDE BET AT THE TABLE PAID": "テーブルのサイドベットをすべて配当済み"
+}

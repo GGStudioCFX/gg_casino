@@ -1,0 +1,23 @@
+{
+  "INNER RING": "内圈",
+  "MIDDLE RING": "中圈",
+  "OUTER RING": "外圈",
+  "PAYS EVERY SIDE BET AT THE TABLE": "赔付本桌每个边注",
+  "PICKS THE HOT SEAT": "选出幸运座位",
+  "PAYS THE HOT SEAT, UP TO THE JACKPOT": "赔付幸运座位，最高可达奖池",
+  "INNER": "内圈",
+  "HOT SEAT": "幸运座位",
+  "OUTER": "外圈",
+  "SIDE BET AT THE TABLES NEARBY": "附近牌桌可下边注",
+  "INNER RING PAYS EVERY SIDE BET": "内圈赔付每个边注",
+  "MIDDLE RING PICKS THE HOT SEAT": "中圈选出幸运座位",
+  "OUTER RING PAYS UP TO THE JACKPOT": "外圈最高赔付奖池",
+  "LAST SPIN": "上一次旋转",
+  "THIS SPIN": "本次旋转",
+  "NO SPIN YET": "尚未旋转",
+  "SEAT {0}": "{0} 号座",
+  "SEAT {0} WON": "{0} 号座赢得",
+  "SEAT {0} WINS": "{0} 号座获胜",
+  "JACKPOT!": "奖池！",
+  "EVERY SIDE BET AT THE TABLE PAID": "本桌每个边注均已赔付"
+}

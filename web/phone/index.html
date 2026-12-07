@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Casino</title>
+    <link rel="stylesheet" href="../theme.css">
+    <link rel="stylesheet" href="shell.css">
+</head>
+<body>
+    <div id="app">
+        <nav id="rail"></nav>
+        <header id="top">
+            <button class="top-btn" id="back" hidden></button>
+            <div id="brand">
+                <span id="title"></span>
+                <span id="free-chip" class="chip" hidden></span>
+            </div>
+            <span id="streak" class="streak" hidden></span>
+            <button id="balance-pill">
+                <span id="balance-icon"></span>
+                <span id="balance" class="num"></span>
+            </button>
+            <button id="deposit"></button>
+        </header>
+        <main id="screens"></main>
+        <nav id="tabs"></nav>
+    </div>
+    <div id="toast" hidden></div>
+    <div id="shade" hidden></div>
+    <div id="sheet" hidden></div>
+
+    <script src="../shared/money.js"></script>
+    <script src="host.js"></script>
+    <script src="shell.js"></script>
+</body>
+</html>

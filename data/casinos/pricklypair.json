@@ -1,0 +1,459 @@
+{
+ "casino": "pricklypair",
+ "building": "gg_mlo_pricklypair",
+ "frame": {
+  "mlo": "gg_pp_prickly_pair",
+  "p0": [
+   906.5921,
+   2648.9823
+  ],
+  "ang": -1.9,
+  "ffl": 40.2
+ },
+ "banks": [],
+ "places": [
+  {
+   "spot": "saloon_e1_01",
+   "kind": "vinewood_sevens",
+   "x": 919.045,
+   "y": 2673.883,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_e1_03",
+   "kind": "video_poker",
+   "x": 918.708,
+   "y": 2663.749,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "saloon_e1_04",
+   "kind": "video_poker",
+   "x": 918.743,
+   "y": 2664.798,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "saloon_e2_01",
+   "kind": "furnace7",
+   "x": 918.717,
+   "y": 2666.139,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_e2_02",
+   "kind": "furnace7",
+   "x": 918.751,
+   "y": 2667.189,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_e2_03",
+   "kind": "ice_carat",
+   "x": 918.597,
+   "y": 2668.245,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_e2_04",
+   "kind": "ice_carat",
+   "x": 918.632,
+   "y": 2669.295,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_e3_01",
+   "kind": "vinewood_sevens",
+   "x": 918.94,
+   "y": 2670.735,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_e3_02",
+   "kind": "vinewood_sevens",
+   "x": 918.975,
+   "y": 2671.784,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_e3_03",
+   "kind": "vinewood_sevens",
+   "x": 919.01,
+   "y": 2672.834,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "twin",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i1_01",
+   "kind": "four_corners",
+   "x": 913.691,
+   "y": 2665.131,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i1_02",
+   "kind": "sandy_saucers",
+   "x": 913.73,
+   "y": 2666.281,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i1_03",
+   "kind": "aurora_howl",
+   "x": 913.768,
+   "y": 2667.43,
+   "z": 40.2,
+   "heading": 268.1,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i2_01",
+   "kind": "video_keno",
+   "x": 914.572,
+   "y": 2664.676,
+   "z": 40.2,
+   "heading": 88.1,
+   "look": {
+    "family": "pillar",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i2_02",
+   "kind": "video_keno",
+   "x": 914.607,
+   "y": 2665.726,
+   "z": 40.2,
+   "heading": 88.1,
+   "look": {
+    "family": "pillar",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "saloon_i2_03",
+   "kind": "furnace7",
+   "x": 914.737,
+   "y": 2666.772,
+   "z": 40.2,
+   "heading": 88.1
+  },
+  {
+   "spot": "saloon_i2_04",
+   "kind": "furnace7",
+   "x": 914.772,
+   "y": 2667.822,
+   "z": 40.2,
+   "heading": 88.1
+  },
+  {
+   "spot": "saloon_i3_01",
+   "kind": "fuego7s",
+   "model": "gg_cas_s3k_fuego",
+   "x": 913.758,
+   "y": 2670.457,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_i3_02",
+   "kind": "ice_carat",
+   "model": "gg_cas_s3k_ice",
+   "x": 913.785,
+   "y": 2671.256,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_i3_03",
+   "kind": "fuego7s",
+   "model": "gg_cas_s3k_fuego",
+   "x": 913.811,
+   "y": 2672.056,
+   "z": 40.2,
+   "heading": 268.1
+  },
+  {
+   "spot": "saloon_i4_01",
+   "kind": "dead_draw",
+   "x": 914.923,
+   "y": 2670.593,
+   "z": 40.2,
+   "heading": 88.1,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "title"
+   }
+  },
+  {
+   "spot": "saloon_i4_02",
+   "kind": "hot_plate",
+   "x": 914.965,
+   "y": 2671.842,
+   "z": 40.2,
+   "heading": 88.1,
+   "look": {
+    "family": "grand",
+    "trim": "ember",
+    "stool": "tuft_red",
+    "topper": "both"
+   }
+  },
+  {
+   "spot": "table_1",
+   "kind": "blackjack",
+   "model": "vw_prop_casino_blckjack_01",
+   "x": 907.704,
+   "y": 2661.402,
+   "z": 40.2,
+   "heading": 178.1,
+   "data": {
+    "dealer": {
+     "model": "gg_pp_dealer_f",
+     "female": true,
+     "look": {
+      "3": [
+       1,
+       0
+      ],
+      "4": [
+       1,
+       2
+      ]
+     }
+    },
+    "cash": true,
+    "colors": {
+     "felt": "crimson",
+     "body": "walnut",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "table_2",
+   "kind": "roulette",
+   "x": 907.826,
+   "y": 2665.05,
+   "z": 40.2,
+   "heading": 178.1,
+   "data": {
+    "dealer": {
+     "model": "gg_pp_dealer_m",
+     "female": false,
+     "look": {
+      "0": [
+       0,
+       0
+      ],
+      "4": [
+       0,
+       1
+      ]
+     }
+    },
+    "colors": {
+     "felt": "crimson",
+     "body": "walnut",
+     "chairs": "crimson"
+    },
+    "strike": false
+   },
+   "model": "vw_prop_casino_roulette_01"
+  },
+  {
+   "spot": "table_3",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": 907.955,
+   "y": 2668.948,
+   "z": 40.2,
+   "heading": 178.1,
+   "data": {
+    "dealer": {
+     "model": "gg_pp_dealer_m",
+     "female": false,
+     "look": {
+      "0": [
+       1,
+       0
+      ],
+      "3": [
+       0,
+       1
+      ],
+      "4": [
+       0,
+       1
+      ]
+     }
+    },
+    "colors": {
+     "felt": "crimson",
+     "body": "walnut",
+     "chairs": "crimson"
+    }
+   }
+  },
+  {
+   "spot": "cashier_1",
+   "kind": "cage",
+   "x": 902.043,
+   "y": 2656.627,
+   "z": 40.2,
+   "heading": 178.1,
+   "data": {
+    "counter": true,
+    "top": 1.06,
+    "seat": 0.764,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "bouncer_door_l",
+   "kind": "bouncer",
+   "x": 909.401,
+   "y": 2674.853,
+   "z": 40.2,
+   "heading": 118.1,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_door_r",
+   "kind": "bouncer",
+   "x": 912.49,
+   "y": 2674.751,
+   "z": 40.2,
+   "heading": 238.1,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_cage",
+   "kind": "bouncer",
+   "x": 900.584,
+   "y": 2657.886,
+   "z": 40.2,
+   "heading": 141.1,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_bar",
+   "kind": "bouncer",
+   "x": 903.55,
+   "y": 2674.897,
+   "z": 40.2,
+   "heading": 28.1,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": 902.348,
+   "y": 2670.335,
+   "z": 41.27,
+   "heading": 88.1
+  },
+  {
+   "spot": "money_counter",
+   "kind": "counting",
+   "x": 911.061,
+   "y": 2649.614,
+   "z": 40.2,
+   "heading": 178.1
+  }
+ ],
+ "left": [
+  {
+   "spots": [
+    "saloon_e1_02",
+    "cashier_1"
+   ],
+   "why": "laid another way (REGROUP): the teller window as a cage at its own counter height; e1_02 stood in the walk off the stair foot and the east wall has no other gap"
+  },
+  {
+   "spots": [
+    "saloon_i1_04"
+   ],
+   "why": "the first island's west face stands three grands at the grand's pitch (REGROUP move)"
+  }
+ ]
+}

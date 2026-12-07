@@ -1,0 +1,43 @@
+{
+    "_note": "The Belladonna's doors for ox_doorlock: each leaf's world position and heading. kind: public = unlocked, staff = locked, vault = locked to the boss grade; the casino's job opens all three.",
+    "resource": "gg_mlo_belladonna",
+    "short": "belladonna",
+    "doors": [
+        {
+            "id": "front_l", "kind": "public", "label": "Front doors, left pair",
+            "doors": [
+                { "model": "gg_bd_door_ent", "coords": [-1279.7894, 319.3514, 65.945], "heading": 330.17 },
+                { "model": "gg_bd_door_ent", "coords": [-1277.6122, 318.1026, 65.945], "heading": 150.17 }
+            ]
+        },
+        {
+            "id": "front_c", "kind": "public", "label": "Front doors, middle pair",
+            "doors": [
+                { "model": "gg_bd_door_ent", "coords": [-1274.997, 316.6025, 65.945], "heading": 330.17 },
+                { "model": "gg_bd_door_ent", "coords": [-1272.8199, 315.3536, 65.945], "heading": 150.17 }
+            ]
+        },
+        {
+            "id": "front_r", "kind": "public", "label": "Front doors, right pair",
+            "doors": [
+                { "model": "gg_bd_door_ent", "coords": [-1270.2047, 313.8536, 65.945], "heading": 330.17 },
+                { "model": "gg_bd_door_ent", "coords": [-1268.0276, 312.6048, 65.945], "heading": 150.17 }
+            ]
+        },
+        { "id": "reception", "kind": "public", "label": "Reception, the door behind the desk", "model": "gg_bd_door_int", "coords": [-1280.9086, 322.5641, 65.669], "heading": 240.16 },
+        { "id": "cashier", "kind": "public", "label": "Cashier counter, the door at the cage end", "model": "gg_bd_door_int", "coords": [-1265.1712, 312.4192, 65.669], "heading": 60.16 },
+        { "id": "cash_office", "kind": "staff", "label": "Cash office", "model": "gg_bd_door_int", "coords": [-1263.0586, 312.1252, 65.669], "heading": 15.16 },
+        { "id": "staff_stair_top", "kind": "staff", "label": "Staff stair, top floor", "model": "gg_bd_door_int", "coords": [-1287.3512, 330.0458, 71.669], "heading": 16.75 },
+        { "id": "staff_stair_lobby", "kind": "staff", "label": "Staff stair, lobby", "model": "gg_bd_door_int", "coords": [-1287.3512, 330.0458, 64.469], "heading": 16.75 },
+        { "id": "suite_w_bath", "kind": "public", "label": "West suite, bathroom", "model": "gg_bd_door_int", "coords": [-1302.8564, 327.7812, 68.269], "heading": 16.75 },
+        { "id": "suite_w_robe", "kind": "public", "label": "West suite, wardrobe", "model": "gg_bd_door_int", "coords": [-1294.6102, 331.8191, 68.269], "heading": 106.75 },
+        { "id": "suite_e_bath", "kind": "public", "label": "East suite, bathroom", "model": "gg_bd_door_int", "coords": [-1298.1005, 318.7799, 68.269], "heading": 286.75 },
+        { "id": "suite_e_robe", "kind": "public", "label": "East suite, wardrobe", "model": "gg_bd_door_int", "coords": [-1291.3813, 327.3709, 68.269], "heading": 196.75 }
+    ],
+    "skipped": [
+        { "what": "West and east suite entrances (double doors)", "why": "gg_mlo_belladonna client/suites.lua already holds them in the game's door system and opens them for the suite's guests; a second lock would fight it." },
+        { "what": "Lift doors", "why": "Local props moved by the MLO's own lift script, not doors the game's door system knows." },
+        { "what": "Vault door", "why": "A scripted prop of the MLO's vault script (vault.lua), not a placed door; its door lock comes later." },
+        { "what": "Restrooms and the main stair", "why": "Open arches with no door." }
+    ]
+}

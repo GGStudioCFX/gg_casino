@@ -1,0 +1,30 @@
+{
+    "_note": "The Prickly Pair's doors for ox_doorlock: each leaf's world position and heading. kind: public = unlocked, staff = locked, vault = locked to the boss grade; the casino's job opens all three.",
+    "resource": "gg_mlo_pricklypair",
+    "short": "pricklypair",
+    "doors": [
+        {
+            "id": "saloon", "kind": "public", "label": "Saloon front, batwing doors",
+            "doors": [
+                { "model": "gg_pp_door_batwing01", "coords": [910.0859, 2675.7313, 41.28], "heading": 178.1 },
+                { "model": "gg_pp_door_batwing02", "coords": [911.8749, 2675.6719, 41.28], "heading": 178.1 }
+            ]
+        },
+        {
+            "id": "balcony", "kind": "public", "label": "Balcony, french doors",
+            "doors": [
+                { "model": "gg_pp_door_french01", "coords": [910.2208, 2675.7268, 44.5705], "heading": 178.1 },
+                { "model": "gg_pp_door_french02", "coords": [911.74, 2675.6764, 44.5705], "heading": 178.1 }
+            ]
+        },
+        { "id": "cage", "kind": "staff", "label": "Cage to the stock room", "model": "gg_pp_door_cage01", "coords": [904.9612, 2654.1083, 41.353], "heading": 268.1 },
+        { "id": "vault", "kind": "vault", "label": "Vault", "model": "gg_pp_door_vault01", "coords": [901.2173, 2652.9678, 41.31], "heading": 178.1 },
+        { "id": "stock_bar", "kind": "staff", "label": "Stock room to the bar", "model": "gg_pp_door_panel01", "coords": [907.7076, 2656.5496, 41.353], "heading": 178.1 },
+        { "id": "stock_out", "kind": "staff", "label": "Stock room, back door out", "model": "gg_pp_door_plank01", "coords": [910.2271, 2649.0119, 41.353], "heading": 358.1 },
+        { "id": "wc_m", "kind": "public", "label": "Men's restroom", "model": "gg_pp_door_panel02", "coords": [913.7346, 2654.2485, 41.353], "heading": 178.1 },
+        { "id": "wc_f", "kind": "public", "label": "Women's restroom", "model": "gg_pp_door_panel02", "coords": [916.8329, 2654.1457, 41.353], "heading": 178.1 }
+    ],
+    "skipped": [
+        { "what": "Saloon to the cage", "why": "An open doorway with no door." }
+    ]
+}

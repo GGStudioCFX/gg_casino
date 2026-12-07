@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>gg_casino seat screen</title>
+    <link rel="stylesheet" href="../slots/slots.css">
+    <link rel="stylesheet" href="../theme.css">
+    <link rel="stylesheet" href="../shared/cashstep.css">
+    <style>
+        html, body { background: transparent; }
+        #atlas { display: none; }
+
+        #cs-layer {
+            position: absolute; left: 0; top: 0; width: 1024px; height: 768px; overflow: hidden; pointer-events: none;
+            font-family: "Segoe UI", Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+            --tile-on: rgba(0, 0, 0, 0.300);
+            --tile-hi: rgba(78, 77, 73, 0.384);
+            --halo: 0 0 12px rgba(0,0,0,1.00), 0 0 12px rgba(0,0,0,0.72);
+            --tile-glow: none;
+            --tile-edge: transparent;
+            --primary: rgba(232, 48, 58, 0.94);
+            --primary-hi: rgba(233, 61, 69, 0.94);
+            --down: var(--gc-loss, #c4918d);
+        }
+        #cs-layer .cs-step, #cs-layer .cs-place { position: absolute; box-sizing: border-box; }
+        #cs-layer .cs-step { text-shadow: var(--halo); }
+        #cs-layer .cs-place { text-shadow: var(--bet-halo, none); }
+        #cs-layer .cs-btn, #cs-layer .cs-max, #cs-layer .cs-place, #cs-layer .cs-amt { border-radius: 3px; box-shadow: none; }
+        #cs-layer .cs-place[data-hover="true"] { filter: none; background-color: var(--primary-hi); }
+        #cs-layer .cs-btn span, #cs-layer .cs-max span { font-size: 1.6em; }
+        #cs-layer .cs-amt-label { font-size: 1.7em; }
+        #cs-layer .cs-amt-value { font-size: 4em; }
+        #cs-layer .cs-amt-limit { font-size: 1.4em; }
+        #cs-layer .cs-step[data-free="true"][data-on="true"] { display: block; }
+        #cs-layer .cs-step[data-free="true"] .cs-side { display: contents; }
+        #cs-layer .cs-step[data-free="true"] .cs-btn,
+        #cs-layer .cs-step[data-free="true"] .cs-max,
+        #cs-layer .cs-step[data-free="true"] .cs-amt { position: absolute; }
+        #cs-layer .cs-step[data-free="true"] .cs-amt {
+            display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; align-content: center;
+            column-gap: .8em; row-gap: .1em; padding: 0 1.1em .2em;
+        }
+        #cs-layer .cs-step[data-free="true"] .cs-amt-label { grid-column: 1; grid-row: 1; align-self: end; font-size: 1.3em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        #cs-layer .cs-step[data-free="true"] .cs-amt-limit { grid-column: 1; grid-row: 2; align-self: start; font-size: 1.1em; overflow: hidden; text-overflow: ellipsis; }
+        #cs-layer .cs-step[data-free="true"] .cs-amt-value { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 2.6em; }
+    </style>
+</head>
+<body>
+    <canvas id="deck" width="1024" height="768"></canvas>
+    <div id="cs-layer"></div>
+    <canvas id="atlas" width="512" height="1024"></canvas>
+    <script src="../slots/core/util.js"></script>
+    <script src="../slots/core/art.js"></script>
+    <script src="../slots/core/page.js"></script>
+    <script src="../shared/cashstep.js"></script>
+    <script src="chips.js"></script>
+    <script src="seatdeck.js"></script>
+</body>
+</html>

@@ -1,0 +1,574 @@
+{
+ "casino": "jurassicjackpot",
+ "building": "tstudio_jurassic_jackpot",
+ "frame": {
+  "mlo": "johanni_jurassic_jackpot_milo (tstudio_jurassic_jackpot)",
+  "p0": [
+   -247.246,
+   -919.344
+  ],
+  "ang": 340.0100286,
+  "ffl": 31.314
+ },
+ "theme": {
+  "trim": "jade",
+  "stool": "velvet_gold",
+  "colors": {
+   "felt": "casino_green",
+   "body": "cognac",
+   "chairs": "cognac"
+  }
+ },
+ "banks": [
+  {
+   "spot": "JJ01",
+   "kind": "aurora_howl",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -255.125,
+   "y": -900.953,
+   "z": 31.314,
+   "heading": 340,
+   "sign": false,
+   "at": [
+    [
+     -255.665,
+     -900.756,
+     31.314
+    ],
+    [
+     -254.585,
+     -901.15,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ02",
+   "kind": "chiliad_storm",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": -252.021,
+   "y": -902.082,
+   "z": 31.314,
+   "heading": 340,
+   "sign": false,
+   "at": [
+    [
+     -252.561,
+     -901.885,
+     31.314
+    ],
+    [
+     -251.481,
+     -902.279,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ03",
+   "kind": "titan_isle",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -242.494,
+   "y": -905.548,
+   "z": 31.314,
+   "heading": 340,
+   "sign": false,
+   "at": [
+    [
+     -243.034,
+     -905.351,
+     31.314
+    ],
+    [
+     -241.954,
+     -905.745,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ04",
+   "kind": "blaine_legends",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -239.596,
+   "y": -906.602,
+   "z": 31.314,
+   "heading": 340,
+   "sign": false,
+   "at": [
+    [
+     -240.136,
+     -906.405,
+     31.314
+    ],
+    [
+     -239.056,
+     -906.799,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ05",
+   "kind": "four_corners",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -236.594,
+   "y": -907.694,
+   "z": 31.314,
+   "heading": 340,
+   "sign": false,
+   "at": [
+    [
+     -237.134,
+     -907.497,
+     31.314
+    ],
+    [
+     -236.054,
+     -907.891,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ06",
+   "kind": "titan_isle",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -264.685,
+   "y": -921.322,
+   "z": 31.314,
+   "heading": 160,
+   "sign": false,
+   "at": [
+    [
+     -264.145,
+     -921.519,
+     31.314
+    ],
+    [
+     -265.225,
+     -921.125,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ07",
+   "kind": "leviathan_deep",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -261.581,
+   "y": -922.451,
+   "z": 31.314,
+   "heading": 160,
+   "sign": false,
+   "at": [
+    [
+     -261.041,
+     -922.648,
+     31.314
+    ],
+    [
+     -262.121,
+     -922.254,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ08",
+   "kind": "titan_isle",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -258.486,
+   "y": -923.577,
+   "z": 31.314,
+   "heading": 160,
+   "sign": false,
+   "at": [
+    [
+     -257.946,
+     -923.774,
+     31.314
+    ],
+    [
+     -259.026,
+     -923.38,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ09",
+   "kind": "solar_scarab",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -249.063,
+   "y": -927.005,
+   "z": 31.314,
+   "heading": 160,
+   "sign": false,
+   "at": [
+    [
+     -248.523,
+     -927.202,
+     31.314
+    ],
+    [
+     -249.603,
+     -926.808,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ10",
+   "kind": "aurora_howl",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -246.154,
+   "y": -928.063,
+   "z": 31.314,
+   "heading": 160,
+   "sign": false,
+   "at": [
+    [
+     -245.614,
+     -928.26,
+     31.314
+    ],
+    [
+     -246.694,
+     -927.866,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ11",
+   "kind": "ember_crown",
+   "arrange": "row",
+   "count": 3,
+   "look": {
+    "family": "grand",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "both"
+   },
+   "x": -234.336,
+   "y": -910.473,
+   "z": 31.314,
+   "heading": 250,
+   "sign": false,
+   "at": [
+    [
+     -233.943,
+     -909.392,
+     31.314
+    ],
+    [
+     -234.336,
+     -910.473,
+     31.314
+    ],
+    [
+     -234.729,
+     -911.554,
+     31.314
+    ]
+   ]
+  },
+  {
+   "spot": "JJ12",
+   "kind": "video_poker",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "twin",
+    "trim": "jade",
+    "stool": "velvet_gold",
+    "topper": "title"
+   },
+   "x": -258.914,
+   "y": -902.773,
+   "z": 31.314,
+   "heading": 70,
+   "sign": false,
+   "at": [
+    [
+     -259.051,
+     -903.149,
+     31.314
+    ],
+    [
+     -258.777,
+     -902.397,
+     31.314
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "spot": "BJ1",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": -237.657,
+   "y": -912.996,
+   "z": 31.314,
+   "heading": 100.6,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "RL1",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": -256.207,
+   "y": -909.793,
+   "z": 31.314,
+   "heading": 340,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "PK8_1",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": -242.902,
+   "y": -909.476,
+   "z": 31.314,
+   "heading": 345.8,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "BJ2",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": -261.343,
+   "y": -916.969,
+   "z": 31.314,
+   "heading": 283.2,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "BJ3",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": -257.038,
+   "y": -905.639,
+   "z": 31.314,
+   "heading": 218.9,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "BJ4",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": -241.898,
+   "y": -924.301,
+   "z": 31.314,
+   "heading": 36.6,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "BJ5",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": -252.005,
+   "y": -905.9,
+   "z": 31.314,
+   "heading": 319.2,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "BAC1",
+   "kind": "baccarat",
+   "x": -258.069,
+   "y": -916.199,
+   "z": 31.314,
+   "heading": 131.9,
+   "data": {
+    "colors": {
+     "felt": "casino_green",
+     "body": "cognac",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "wheel_1",
+   "kind": "prize_wheel",
+   "x": -247.984,
+   "y": -906.788,
+   "z": 31.345,
+   "heading": 340,
+   "wheel": {
+    "type": "lucky"
+   }
+  },
+  {
+   "spot": "prize_car",
+   "kind": "prize_car",
+   "x": -233.941,
+   "y": -920.496,
+   "z": 31.614,
+   "heading": 70,
+   "data": {
+    "spin": false
+   }
+  },
+  {
+   "spot": "cage_main",
+   "kind": "cage",
+   "x": -262.752,
+   "y": -912.416,
+   "z": 31.314,
+   "heading": 160,
+   "data": {
+    "counter": true,
+    "top": 0.775,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": -251.8,
+   "y": -912.931,
+   "z": 32.722,
+   "heading": 227.9
+  },
+  {
+   "spot": "bouncer_door_l",
+   "kind": "bouncer",
+   "x": -264.784,
+   "y": -902.364,
+   "z": 31.32,
+   "heading": 160,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_door_r",
+   "kind": "bouncer",
+   "x": -261.025,
+   "y": -903.731,
+   "z": 31.32,
+   "heading": 160,
+   "data": {
+    "alone": true
+   }
+  }
+ ]
+}

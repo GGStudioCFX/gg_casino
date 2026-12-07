@@ -1,0 +1,588 @@
+{
+ "casino": "patoche",
+ "building": "patoche_casino",
+ "frame": {
+  "mlo": "patoche_casino_col (patoche_casino)",
+  "p0": [
+   1091.6007,
+   -2316.6597
+  ],
+  "ang": 0,
+  "ffl": 23.454
+ },
+ "theme": {
+  "trim": "neon",
+  "stool": "chrome_black",
+  "colors": {
+   "felt": "charcoal",
+   "body": "walnut",
+   "chairs": "cognac"
+  }
+ },
+ "banks": [
+  {
+   "spot": "PT_A1",
+   "kind": "neon_overdrive",
+   "arrange": "row",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1084.881,
+   "y": -2310.04,
+   "z": 23.459,
+   "heading": 356,
+   "sign": false,
+   "at": [
+    [
+     1083.16,
+     -2309.92,
+     23.459
+    ],
+    [
+     1084.307,
+     -2310,
+     23.459
+    ],
+    [
+     1085.455,
+     -2310.08,
+     23.459
+    ],
+    [
+     1086.602,
+     -2310.161,
+     23.459
+    ]
+   ]
+  },
+  {
+   "spot": "PT_A2",
+   "kind": "hop_city",
+   "arrange": "row",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1089.975,
+   "y": -2310.396,
+   "z": 23.459,
+   "heading": 356,
+   "sign": false,
+   "at": [
+    [
+     1088.254,
+     -2310.276,
+     23.459
+    ],
+    [
+     1089.401,
+     -2310.356,
+     23.459
+    ],
+    [
+     1090.548,
+     -2310.436,
+     23.459
+    ],
+    [
+     1091.695,
+     -2310.517,
+     23.459
+    ]
+   ]
+  },
+  {
+   "spot": "PT_B",
+   "kind": "dock_stack",
+   "kinds": [
+    "dock_stack",
+    "dock_stack",
+    "dock_stack",
+    "dock_stack",
+    "pier_pressure",
+    "pier_pressure",
+    "pier_pressure",
+    "pier_pressure"
+   ],
+   "arrange": "b2b",
+   "count": 8,
+   "look": {
+    "family": "grand",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1085.034,
+   "y": -2315.622,
+   "z": 23.453,
+   "heading": 263,
+   "sign": false,
+   "at": [
+    [
+     1085.244,
+     -2313.91,
+     23.453
+    ],
+    [
+     1085.104,
+     -2315.051,
+     23.453
+    ],
+    [
+     1084.964,
+     -2316.193,
+     23.453
+    ],
+    [
+     1084.824,
+     -2317.334,
+     23.453
+    ],
+    [
+     1085.449,
+     -2317.411,
+     23.453
+    ],
+    [
+     1085.589,
+     -2316.269,
+     23.453
+    ],
+    [
+     1085.729,
+     -2315.128,
+     23.453
+    ],
+    [
+     1085.869,
+     -2313.987,
+     23.453
+    ]
+   ]
+  },
+  {
+   "spot": "PT_C",
+   "kind": "la_mesa_murals",
+   "kinds": [
+    "la_mesa_murals",
+    "la_mesa_murals",
+    "la_mesa_murals",
+    "la_mesa_murals",
+    "dead_draw",
+    "dead_draw",
+    "dead_draw",
+    "dead_draw"
+   ],
+   "arrange": "b2b",
+   "count": 8,
+   "look": {
+    "family": "grand",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1079.08,
+   "y": -2321.923,
+   "z": 23.453,
+   "heading": 267,
+   "sign": false,
+   "at": [
+    [
+     1079.171,
+     -2320.201,
+     23.453
+    ],
+    [
+     1079.11,
+     -2321.349,
+     23.453
+    ],
+    [
+     1079.05,
+     -2322.498,
+     23.453
+    ],
+    [
+     1078.99,
+     -2323.646,
+     23.453
+    ],
+    [
+     1079.619,
+     -2323.679,
+     23.453
+    ],
+    [
+     1079.679,
+     -2322.531,
+     23.453
+    ],
+    [
+     1079.739,
+     -2321.382,
+     23.453
+    ],
+    [
+     1079.8,
+     -2320.234,
+     23.453
+    ]
+   ]
+  },
+  {
+   "spot": "PT_D",
+   "kind": "video_poker",
+   "arrange": "row",
+   "count": 4,
+   "look": {
+    "family": "twin",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "title"
+   },
+   "x": 1075.816,
+   "y": -2322.113,
+   "z": 23.453,
+   "heading": 87,
+   "sign": false,
+   "at": [
+    [
+     1075.753,
+     -2323.311,
+     23.453
+    ],
+    [
+     1075.795,
+     -2322.512,
+     23.453
+    ],
+    [
+     1075.837,
+     -2321.713,
+     23.453
+    ],
+    [
+     1075.879,
+     -2320.914,
+     23.453
+    ]
+   ]
+  },
+  {
+   "spot": "PT_E",
+   "kind": "vinewood_sevens",
+   "arrange": "row",
+   "count": 4,
+   "look": {
+    "family": "twin",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1086.01,
+   "y": -2327.002,
+   "z": 23.453,
+   "heading": 176,
+   "sign": false,
+   "at": [
+    [
+     1087.207,
+     -2327.086,
+     23.453
+    ],
+    [
+     1086.409,
+     -2327.03,
+     23.453
+    ],
+    [
+     1085.611,
+     -2326.974,
+     23.453
+    ],
+    [
+     1084.813,
+     -2326.919,
+     23.453
+    ]
+   ]
+  },
+  {
+   "spot": "PT_F",
+   "kind": "video_keno",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "pillar",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1093.17,
+   "y": -2310.582,
+   "z": 23.459,
+   "heading": 86,
+   "sign": false,
+   "at": [
+    [
+     1093.134,
+     -2311.1,
+     23.459
+    ],
+    [
+     1093.206,
+     -2310.063,
+     23.459
+    ]
+   ]
+  },
+  {
+   "spot": "PT_G",
+   "kind": "rockford_flip",
+   "arrange": "row",
+   "count": 4,
+   "look": {
+    "family": "grand",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "both"
+   },
+   "x": 1098.285,
+   "y": -2310.136,
+   "z": 23.457,
+   "heading": 356,
+   "sign": false,
+   "at": [
+    [
+     1096.564,
+     -2310.016,
+     23.457
+    ],
+    [
+     1097.712,
+     -2310.096,
+     23.457
+    ],
+    [
+     1098.859,
+     -2310.176,
+     23.457
+    ],
+    [
+     1100.006,
+     -2310.257,
+     23.457
+    ]
+   ]
+  },
+  {
+   "spot": "PT_P",
+   "kind": "multi_poker",
+   "arrange": "row",
+   "count": 2,
+   "look": {
+    "family": "halo",
+    "trim": "neon",
+    "stool": "chrome_black",
+    "topper": "title"
+   },
+   "x": 1092.69,
+   "y": -2319.015,
+   "z": 23.459,
+   "heading": 86,
+   "sign": false,
+   "at": [
+    [
+     1092.662,
+     -2319.414,
+     23.459
+    ],
+    [
+     1092.718,
+     -2318.616,
+     23.459
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "spot": "BJ1",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": 1102.663,
+   "y": -2316.213,
+   "z": 23.456,
+   "heading": 178,
+   "data": {
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "HP1",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 1090.047,
+   "y": -2315.048,
+   "z": 23.453,
+   "heading": 266
+  },
+  {
+   "spot": "HP2",
+   "kind": "holdem",
+   "model": "vw_prop_casino_3cardpoker_01b",
+   "x": 1099.589,
+   "y": -2319.677,
+   "z": 23.458,
+   "heading": 356
+  },
+  {
+   "spot": "BAC1",
+   "kind": "baccarat",
+   "x": 1095.457,
+   "y": -2315.659,
+   "z": 23.459,
+   "heading": 87,
+   "data": {
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "RL2",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": 1085.867,
+   "y": -2323.123,
+   "z": 23.445,
+   "heading": 177,
+   "data": {
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "RL3",
+   "kind": "roulette",
+   "model": "vw_prop_casino_roulette_01",
+   "x": 1106.301,
+   "y": -2319.073,
+   "z": 23.457,
+   "heading": 266,
+   "data": {
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    },
+    "strike": false
+   }
+  },
+  {
+   "spot": "BJ2",
+   "kind": "blackjack",
+   "model": "gg_cas_table_blackjack_plus",
+   "x": 1089.658,
+   "y": -2325.651,
+   "z": 23.455,
+   "heading": 266,
+   "data": {
+    "cash": true,
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "PK8_1",
+   "kind": "holdem",
+   "model": "gg_cas_table_poker8",
+   "x": 1107.55,
+   "y": -2315.25,
+   "z": 23.454,
+   "heading": 356,
+   "data": {
+    "colors": {
+     "felt": "charcoal",
+     "body": "walnut",
+     "chairs": "cognac"
+    }
+   }
+  },
+  {
+   "spot": "wheel_1",
+   "kind": "prize_wheel",
+   "x": 1076.43,
+   "y": -2316.934,
+   "z": 23.464,
+   "heading": 85,
+   "wheel": {
+    "type": "lucky"
+   }
+  },
+  {
+   "spot": "cage_main",
+   "kind": "cage",
+   "x": 1104.94,
+   "y": -2310.05,
+   "z": 23.454,
+   "heading": 356,
+   "data": {
+    "counter": true,
+    "top": 0.991,
+    "dressed": true
+   }
+  },
+  {
+   "spot": "bar_main",
+   "kind": "bar",
+   "model": "vw_prop_casino_till",
+   "x": 1112.52,
+   "y": -2314.28,
+   "z": 24.516,
+   "heading": 266
+  },
+  {
+   "spot": "bouncer_door_n",
+   "kind": "bouncer",
+   "x": 1078.115,
+   "y": -2310.657,
+   "z": 23.454,
+   "heading": 266,
+   "data": {
+    "alone": true
+   }
+  },
+  {
+   "spot": "bouncer_door_s",
+   "kind": "bouncer",
+   "x": 1077.934,
+   "y": -2313.251,
+   "z": 23.454,
+   "heading": 266,
+   "data": {
+    "alone": true
+   }
+  }
+ ]
+}

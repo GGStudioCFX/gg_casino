@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Wheel face</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <link rel="stylesheet" href="face.css">
+</head>
+<body>
+    <div id="face" class="face">
+        <div id="back" class="back"><div id="backPicture" class="back-picture"></div></div>
+        <img id="picture" class="picture" alt="">
+        <canvas id="wedges" width="1536" height="1536"></canvas>
+        <div id="fills" class="fills"></div>
+        <div id="motion" class="motion"><canvas id="motionA"></canvas><canvas id="motionB"></canvas></div>
+        <div id="chase" class="chase"><canvas id="chaseGlow"></canvas><canvas id="chaseTint"></canvas></div>
+        <canvas id="over" width="1536" height="1536"></canvas>
+        <div id="slots" class="slots"></div>
+    </div>
+    <div id="hub" class="hub" data-mode="logo" data-tone="">
+        <canvas id="medal" width="512" height="512"></canvas>
+        <div class="hub-picture" id="hubPicture"></div>
+        <div class="hub-cover" id="hubCover"></div>
+        <canvas id="rim" width="512" height="512"></canvas>
+        <div class="hub-logo" id="hubLogo"></div>
+        <div class="hub-text" id="hubText"></div>
+        <div class="hub-prompt" id="hubPrompt">
+            <div class="hub-rows" id="hubRows"></div>
+            <div class="hub-line" id="hubLine"></div>
+        </div>
+        <div class="hub-won" id="hubWon">
+            <div class="hub-won-title" id="hubWonTitle"></div>
+            <div class="hub-won-prize" id="hubWonPrize"></div>
+        </div>
+    </div>
+    <script src="icons.js"></script>
+    <script src="../logo.js"></script>
+    <script src="face.js"></script>
+</body>
+</html>
