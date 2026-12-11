@@ -80,4 +80,4 @@ belong to Rockstar Games.
 
 ## Stats
 
-[![Downloads](https://img.shields.io/github/downloads/GGStudioCFX/gg_casino/total?label=Downloads&logo=github&color=2ea043&style=for-the-badge&cacheSeconds=300)](https://github.com/GGStudioCFX/gg_casino/releases/latest)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FGGStudioCFX%2Fgg_casino%2Fbadges%2Fdownloads.json&style=for-the-badge)](https://github.com/GGStudioCFX/gg_casino/releases/latest)
