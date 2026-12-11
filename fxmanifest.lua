@@ -4,7 +4,7 @@ lua54 'yes'
 
 name 'gg_casino'
 author 'GG Studio'
-version '1.0.6'
+version '1.0.7'
 description 'A full casino for FiveM: slot machines, card tables, roulette, poker and prize wheels'
 
 gg_lib 'settings'
@@ -30,12 +30,14 @@ dependencies {
     'gg_lib',
 }
 
-shared_script 'core/boot.lua'
+shared_scripts {
+    '@gg_lib/init.lua',
+    'core/boot.lua',
+}
 
 server_script 'core/rng/server/entropy.js'
 
 casino_shared_scripts {
-    '@gg_lib/init.lua',
     'core/lang/shared.lua',
     'schema/shared.lua',
     'core/games/shared/registry.lua',

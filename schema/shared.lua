@@ -49,6 +49,16 @@ settings.script({
 
     updates = {
         {
+            version   = "1.0.7",
+            at        = 1797026216,
+            kind      = "fix",
+            important = true,
+            title     = "Casino Creator in /ggsettings",
+            changes   = {
+                "Casino Creator shows in /ggsettings again, so you can set it up in game",
+            },
+        },
+        {
             version   = "1.0.6",
             at        = 1795262526,
             kind      = "major",
