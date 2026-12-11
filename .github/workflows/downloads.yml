@@ -1,0 +1,44 @@
+name: Downloads badge
+
+# Keeps the README's Downloads badge at every download ever made, including releases that were later
+# taken down (GitHub drops a removed release's count). Writes badges/downloads.json for shields.io.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: downloads-badge
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Count every download
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Downloads of releases no longer on GitHub: v1.0.6 (44), replaced by v1.0.7 on 2026-12-11.
+          REMOVED: "44"
+        run: |
+          live=$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq '.[].assets[].download_count' | awk '{ s += $1 } END { print s + 0 }')
+          total=$(( live + REMOVED ))
+          shown=$(echo "$total" | sed ':a;s/\B[0-9]\{3\}\>/,&/;ta')
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          mkdir badge && cd badge
+          git init -q -b badges
+          printf '{"schemaVersion":1,"label":"Downloads","message":"%s","color":"2ea043","namedLogo":"github","cacheSeconds":300}\n' "$shown" > downloads.json
+
+          if git fetch -q --depth 1 "$remote" badges 2>/dev/null && git show FETCH_HEAD:downloads.json | cmp -s - downloads.json; then
+            echo "Still $shown downloads"
+            exit 0
+          fi
+
+          git add downloads.json
+          git -c user.name="SAG" -c user.email="106892575+SagginChairLLC@users.noreply.github.com" commit -q -m "Downloads: $shown"
+          git push -q -f "$remote" badges
+          echo "Badge now $shown downloads ($live on GitHub + $REMOVED from removed releases)"
