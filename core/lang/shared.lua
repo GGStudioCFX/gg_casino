@@ -81,6 +81,8 @@ local CHIP_WORDS = {
     ["pt-br"] = { { many = "fichas", one = "ficha", agree = "[ad][ao]" } },
     ru = { { many = "фишек", one = "фишка", few = "фишки" } },
     lv = { { many = "žetoni", one = "žetons", few = "žetoni" } },
+    -- Polish says one only for 1 itself: 21 żetonów, 22 żetony.
+    pl = { { many = "żetonów", one = "żeton", few = "żetony", exact = true } },
 }
 
 local function countOf(word)
@@ -98,7 +100,7 @@ local function chipWords(text)
                 if not digits or (gap == "" and after:match("^[%w\128-\255]")) then return nil end
 
                 local last = tonumber(digits:sub(-2)) or 0
-                local one = digits == "1" or (words.few and last % 10 == 1 and last ~= 11)
+                local one = digits == "1" or (words.few and not words.exact and last % 10 == 1 and last ~= 11)
 
                 if one then
                     if words.agree and gap == " " then after = after:gsub("^(.+" .. words.agree .. ")s$", "%1") end

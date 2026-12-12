@@ -49,6 +49,17 @@ settings.script({
 
     updates = {
         {
+            version   = "1.0.8",
+            at        = 1797082175,
+            kind      = "feature",
+            important = false,
+            title     = "Polish language",
+            changes   = {
+                "Polski is a language you can pick in /ggsettings. Needs gg_lib 1.1.5.",
+                "The Casino Creator settings page is translated in every language.",
+            },
+        },
+        {
             version   = "1.0.7",
             at        = 1797026216,
             kind      = "fix",

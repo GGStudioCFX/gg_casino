@@ -4,7 +4,7 @@ lua54 'yes'
 
 name 'gg_casino'
 author 'GG Studio'
-version '1.0.7'
+version '1.0.8'
 description 'A full casino for FiveM: slot machines, card tables, roulette, poker and prize wheels'
 
 gg_lib 'settings'
