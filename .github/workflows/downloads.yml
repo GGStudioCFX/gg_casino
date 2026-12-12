@@ -21,8 +21,9 @@ jobs:
       - name: Count every download
         env:
           GH_TOKEN: ${{ github.token }}
-          # Downloads of releases no longer on GitHub: v1.0.6 (44), replaced by v1.0.7 on 2026-12-11.
-          REMOVED: "44"
+          # Downloads of releases no longer on GitHub: v1.0.6 (44), replaced by v1.0.7 on 2026-12-11;
+          # v1.0.7 (46), replaced by v1.0.8 on 2026-12-12.
+          REMOVED: "90"
         run: |
           live=$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq '.[].assets[].download_count' | awk '{ s += $1 } END { print s + 0 }')
           total=$(( live + REMOVED ))
