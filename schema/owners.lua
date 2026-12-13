@@ -22,7 +22,7 @@ settings.define("settings.owners.listed", settings.shape.rows({
     help         = "Who can own games while Only Listed Players Can Own Games is on. Type a server ID of someone on now, a citizen ID, or a license: or license2: id in Player and press Find Player (or just save): the server finds them and keeps their FiveM license and license2, so every character on that account is listed.",
     private      = true,
     depends      = { path = "settings.owners.listed_only", equals = true },
-    fields       = {
+    item         = {
         { key = "who",      label = "Player",    type = "string", max_length = 100, placeholder = "12, ABC12345 or license:...",
           help = "A server ID (someone on now), a citizen ID, or a license: or license2: id. Find Player looks it up." },
         { key = "name",     label = "Name",      type = "string", max_length = 100,
@@ -36,6 +36,17 @@ settings.define("settings.owners.listed", settings.shape.rows({
     row_fields   = { "name", "who" },
     row_actions  = { { id = "owners_listed_find", label = "Find Player", icon = "fa-magnifying-glass" } },
     default      = {},
+    migrate      = function(rows)
+        if type(rows) ~= "table" then return rows end
+
+        for index, row in ipairs(rows) do
+            if type(row) == "string" then
+                rows[index] = { who = row, name = "", license = "", license2 = "" }
+            end
+        end
+
+        return rows
+    end,
 }))
 
 settings.define("settings.owners.machines", {

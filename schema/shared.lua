@@ -49,6 +49,16 @@ settings.script({
 
     updates = {
         {
+            version   = "1.0.9",
+            at        = 1797161900,
+            kind      = "fix",
+            important = false,
+            title     = "Find Player in Listed Players",
+            changes   = {
+                "Listed Players has its columns again, so Find Player finds players by server ID, citizen ID or license.",
+            },
+        },
+        {
             version   = "1.0.8",
             at        = 1797082175,
             kind      = "feature",
